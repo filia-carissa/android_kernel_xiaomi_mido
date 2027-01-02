@@ -25,7 +25,7 @@ upload_telegram() {
   duration=$((end_time - START_TIME))
   minutes=$((duration / 60))
   seconds=$((duration % 60))
-  caption=$(printf 'Status: %s\nBuild Time: %sm %ss' "$status" "$minutes" "$seconds")
+  caption=$(printf 'Devices=mido %s\nBuild Time: %sm %ss' "$status" "$minutes" "$seconds")
 
   zip=$(ls -t out/Firefly-afterflare-*.zip 2>/dev/null | head -n 1 || true)
 
